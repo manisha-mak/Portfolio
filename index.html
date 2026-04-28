@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Portfolio.</a>
+        <nav class="navbar">
+            <a href="#home" style="--i:1" class="active">Home</a>
+            <a href="#about" style="--i:2">About</a>
+            <a href="#services" style="--i:3">Services</a>
+            <a href="#projects" style="--i:4">Projects</a>
+            <a href="#contact" style="--i:5">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Manisha</h1>
+            <h3>And I'm a <span class="text"></span></h3>
+            <p>A passionate developer focused on building clean, 
+               <br> functional, and user-friendly applications.
+                <br> I enjoy turning ideas into real-world projects and
+                 <br>continuously improving my skills in web development <br>and software design. 
+            </p>
+            
+            <div class="home-sci">
+                <a href="#" id="github" style="--i:8"><i class='bx bxl-github'></i></a>
+                <a href="#" id="instagram" style="--i:9"><i class='bx bxl-instagram'></i></a>
+                <a href="#" id="linkedin" style="--i:10"><i class='bx bxl-linkedin'></i></a>
+            </div>
+
+            <a href="#" class="btn-box">More About Me</a>
+        </div>
+    </section>
+    <section class="about" id="about">
+     <div class="about-img">
+        
+    </div>
+
+    <div class="about-text">
+        <h2>About <span>Me</span></h2>
+        <h4>Full Stack Developer!</h4>
+        <p>I am a B.Tech student specializing in Artificial Intelligence and Data Science with a strong interest in full stack development. I enjoy building complete applications from front-end to back-end, focusing on creating user-friendly and efficient solutions.
+
+I have worked on projects such as analytical dashboards, management systems, and 2D games using Unity, which helped me strengthen my problem-solving and development skills. I am passionate about learning new technologies and continuously improving my ability to build real-world applications.
+        </p>
+
+        <a href="#" class="btn-box">More About Me</a>
+    </div>
+</section>
+<section>
+    <div class="services" id="services">
+        <div class="container">
+            <h1 class="sub-title">My <span>Services</span></h1>
+            <div class="services-list">
+                <div>
+                    <i class='bx bx-code-alt' style='color:#00eeff'></i>
+                    <h2>💻 Full Stack Web Development</h2>
+                    <p>I build complete web applications from front-end to back-end using modern technologies, ensuring performance, responsiveness, and scalability.</p>
+                    <a href="#" class="read">learn more</a>
+                </div>
+                <div>
+                    <i class='bx bx-crop' ></i>
+                    <h2>🏢 Management System Development</h2>
+                    <p>I build systems like hotel management or student management applications to solve real-world problems efficiently.</p>
+                    <a href="#" class="read">learn more</a>
+                </div>
+                <div>
+                    <i class='bx bxl-apple' style='color:#00eeff'></i>
+                    <h2>Analytics</h2>
+                    <p>I create analytical dashboards that transform data into meaningful insights using charts and interactive components.</p>
+                    <a href="#" class="read">learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="skills" id="skills">
+
+    <h1 class="sub-title">My <span>Skills</span></h1>
+
+    <div class="skills-container">
+
+        <!-- LEFT: TECHNICAL SKILLS -->
+        <div class="skills-box">
+            <h2 class="heading1">Technical Skills</h2>
+
+            <div class="technical-bars">
+
+                <div class="bar">
+                    <i class='bx bxl-html5' style="color:#c95d2e"></i>
+                    <div class="info"><span>HTML</span></div>
+                    <div class="progress-line html"><span></span></div>
+                </div>
+
+                <div class="bar">
+                    <i class='bx bxl-css3' style="color:#147bbc"></i>
+                    <div class="info"><span>CSS</span></div>
+                    <div class="progress-line css"><span></span></div>
+                </div>
+
+                <div class="bar">
+                    <i class='bx bxl-javascript' style="color:#b0bc1e"></i>
+                    <div class="info"><span>JavaScript</span></div>
+                    <div class="progress-line javascript"><span></span></div>
+                </div>
+
+                <div class="bar">
+                    <i class='bx bxl-python' style="color:#c32ec9"></i>
+                    <div class="info"><span>Python</span></div>
+                    <div class="progress-line python"><span></span></div>
+                </div>
+
+                <div class="bar">
+                    <i class='bx bxl-java' style="color:#69bcbc"></i>
+                    <div class="info"><span>Java</span></div>
+                    <div class="progress-line java"><span></span></div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- RIGHT: PROFESSIONAL SKILLS -->
+        <div class="skills-box">
+            <h2 class="heading1">Professional Skills</h2>
+
+            <div class="radial-bars">
+
+                <div class="radial-bar">
+                    <svg viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                        <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+                    </svg>
+                    <div class="percentage">70%</div>
+                    <div class="text">Creativity</div>
+                </div>
+
+                <div class="radial-bar">
+                    <svg viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                        <circle class="path path-2" cx="100" cy="100" r="80"></circle>
+                    </svg>
+                    <div class="percentage">65%</div>
+                    <div class="text">Communication</div>
+                </div>
+
+                <div class="radial-bar">
+                    <svg viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                        <circle class="path path-3" cx="100" cy="100" r="80"></circle>
+                    </svg>
+                    <div class="percentage">70%</div>
+                    <div class="text">Problem Solving</div>
+                </div>
+
+                <div class="radial-bar">
+                    <svg viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                        <circle class="path path-4" cx="100" cy="100" r="80"></circle>
+                    </svg>
+                    <div class="percentage">80%</div>
+                    <div class="text">Teamwork</div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+        <!-- PROJECT 1 -->
+        
+
+           
+        
+        
+<section class="contact" id="contact">
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-text">
+            <h2>Contact <span>Me</span></h2>
+            <h4>Let's Work Together</h4>
+
+            <p>
+                I’m open to opportunities, collaborations, and freelance work.
+                Feel free to reach out if you have any project ideas or just want to connect.
+            </p>
+
+            <ul class="contact-list">
+                <li><i class='bx bxs-send'></i> makeshmanisha9@gmail.com</li>
+                <li><i class='bx bxs-phone'></i> 9080642701</li>
+            </ul>
+
+            <div class="contact-icons">
+               <div class="contact-icons">
+    <a href="#" id="instagram"><i class='bx bxl-instagram'></i></a>
+    <a href="#" id="linkedin"><i class='bx bxl-linkedin'></i></a>
+    <a href="#" id="github"><i class='bx bxl-github'></i></a>
+</div>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="contact-form">
+            <form>
+                <input type="text" placeholder="Enter Your Name" required>
+                <input type="email" placeholder="Enter Your Email" required>
+                <input type="text" placeholder="Enter Your Subject">
+
+                <textarea rows="6" placeholder="Enter Your Message" required></textarea>
+
+                <input type="submit" value="Send Message" class="send">
+            </form>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="last-text">
+    <p>Developed by Manisha © 2026</p>
+</div>
+    <script src="portfolio.js"></script>
+</body>
+</html>
